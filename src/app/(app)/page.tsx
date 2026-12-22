@@ -12,6 +12,7 @@ import { goiYBai } from "@/lib/goi-y-bai";
 import { toMauGuide } from "@/lib/mau-truong";
 import type { LessonPlan } from "@/lib/types";
 import ActivationModal from "@/components/ActivationModal";
+import CodeEntry from "@/components/CodeEntry";
 import ResultPanel from "@/components/ResultPanel";
 import FeedbackPrompt from "@/components/FeedbackPrompt";
 import EmptyResult from "@/components/EmptyResult";
@@ -177,6 +178,8 @@ export default function GiaoAnPage() {
             <p className="mt-3 text-center text-xs text-ink-muted" suppressHydrationWarning>
               {isVip ? "Tài khoản VIP — dùng không giới hạn" : `Còn ${left} lượt dùng thử miễn phí`}
             </p>
+
+            <CodeEntry />
           </div>
         </div>
 
